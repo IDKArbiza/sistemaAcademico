@@ -1,0 +1,7 @@
+{
+  "name": "sistemaAcademico",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
